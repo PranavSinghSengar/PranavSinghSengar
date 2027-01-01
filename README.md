@@ -1,16 +1,43 @@
-## Hi there 👋
 
-<!--
-**PranavSinghSengar/PranavSinghSengar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Pranav Singh Sengar 👋
 
-Here are some ideas to get you started:
+### B.Tech AI & ML Student | Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about programming, problem-solving, 
+artificial intelligence and building useful software.
+
+Currently learning and exploring:
+
+- Python
+- C++
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- Artificial Intelligence & Machine Learning
+- Web Development
+
+### 🚀 My Projects
+
+- Smart Student ID
+- Smart Solar Safety Jacket
+- CodeQuest Coding Quiz
+- Smart Calculator
+
+### 🎯 Current Goals
+
+- Strengthen my programming fundamentals.
+- Build practical projects.
+- Improve problem-solving and DSA.
+- Explore AI and Machine Learning.
+- Build a strong developer portfolio.
+
+### 🛠️ Technologies
+
+Python | C++ | JavaScript | HTML | CSS | Git | GitHub
+
+### 📫 Connect With Me
+
+- GitHub: PranavSinghSengar
+- Location: India
+
+---
+*Learning, building and improving every day.*
